@@ -1,0 +1,39 @@
+Iteration 2
+============================================================
+
+(node:262072) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+PASS ./app.test.js
+  sanitize
+    ✓ trims leading and trailing whitespace (1 ms)
+    ✓ returns empty string when input is only whitespace
+    ✓ leaves already-trimmed text unchanged
+    ✓ trims tabs and newlines (1 ms)
+  isValidTask
+    ✓ returns true for a normal task string
+    ✓ returns false for an empty string (1 ms)
+    ✓ returns false for a whitespace-only string
+    ✓ returns true for a single non-space character
+    ✓ returns true for text surrounded by whitespace
+  createTaskElement
+    ✓ returns an <li> with class task-item (6 ms)
+    ✓ renders the task text in a span.task-text (7 ms)
+    ✓ renders a delete button with correct aria-label (2 ms)
+    ✓ calls onDelete when delete button is clicked (2 ms)
+  addTask
+    ✓ returns true and appends an <li> for a valid task (4 ms)
+    ✓ clears the input field after a successful add (1 ms)
+    ✓ hides the error element after a successful add (1 ms)
+    ✓ returns false and shows error for an empty input (1 ms)
+    ✓ returns false and shows error for whitespace-only input (1 ms)
+    ✓ trims whitespace from input before creating the task (1 ms)
+    ✓ clicking delete removes the task from the list (3 ms)
+    ✓ can add multiple tasks independently (3 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       21 passed, 21 total
+Snapshots:   0 total
+Time:        0.704 s, estimated 1 s
+Ran all test suites.
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?
+
